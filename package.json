@@ -33,7 +33,7 @@
   },
   "homepage": "https://github.com/Matrixkit-js/matrixkit-js",
   "devDependencies": {
-    " mocha-better-spec-reporter": "latest",
+    "mocha-better-spec-reporter": "latest",
     "mocha": "latest",
     "should": "latest",
     "should-approximately-deep": "latest"
