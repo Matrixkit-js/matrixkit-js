@@ -1,43 +1,46 @@
 {
-    "name": "matrixkit-js",
-    "version": "0.0.1",
-    "description": "Matrix manipulation and computation library",
-    "main": "src/index.js",
-    "directories": {
-        "lib": "src",
-        "test": "test"
-    },
-    "scripts": {
-        "test": "mocha --require should-approximately-deep --reporter mocha-better-spec-reporter --recursive"
-    },
-    "repository": "Matrixkit-js/matrixkit-js",
-    "keywords": [
-        "matrix",
-        "decomposition",
-        "SVD",
-        "singular",
-        "value",
-        "EVD",
-        "eigenvalue",
-        "LU",
-        "Qr",
-        "Cholesky",
-        "data",
-        "mining",
-        "datamining",
-        "machine",
-        "learning"
-    ],
-    "author": "Michaël Zasso",
-    "license": "MIT",
-    "bugs": {
-        "url": "https://github.com/Matrixkit-js/matrixkit-js/issues"
-    },
-    "homepage": "https://github.com/Matrixkit-js/matrixkit-js",
-    "devDependencies": {
-        "mocha-better-spec-reporter": "latest",
-        "mocha": "latest",
-        "should": "latest",
-        "should-approximately-deep": "latest"
-    }
+  "name": "matrixkit-js",
+  "version": "0.0.1",
+  "description": "Matrix manipulation and computation library",
+  "main": "src/index.js",
+  "directories": {
+    "lib": "src",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "mocha --require should-approximately-deep --reporter mocha-better-spec-reporter --recursive"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Matrixkit-js/matrixkit-js.git"
+  },
+  "keywords": [
+    "matrix",
+    "decomposition",
+    "SVD",
+    "singular",
+    "value",
+    "EVD",
+    "eigenvalue",
+    "LU",
+    "Qr",
+    "Cholesky",
+    "data",
+    "mining",
+    "datamining",
+    "machine",
+    "learning"
+  ],
+  "author": "Michaël Zasso",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Matrixkit-js/matrixkit-js/issues"
+  },
+  "homepage": "https://github.com/Matrixkit-js/matrixkit-js",
+  "devDependencies": {
+    "mocha-better-spec-reporter": "latest",
+    "mocha": "latest",
+    "should": "latest",
+    "should-approximately-deep": "latest"
+  }
 }
