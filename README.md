@@ -10,6 +10,8 @@ Matrix manipulation and computation library
 
 `$ npm install matrixkit-js`
 
+## [Documentation](./Documentation.md)
+
 ## License
 
   [MIT](./LICENSE)
