@@ -1,6 +1,6 @@
 {
   "name": "matrixkit-js",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Matrix manipulation and computation library",
   "main": "src/index.js",
   "directories": {
@@ -37,7 +37,9 @@
   "bugs": {
     "url": "https://github.com/Matrixkit-js/matrixkit-js/issues"
   },
-  "engines": { "node": ">=2.0.0" },
+  "engines": {
+    "node": ">=2.0.0"
+  },
   "homepage": "https://github.com/Matrixkit-js/matrixkit-js",
   "devDependencies": {
     "benchmark": "^1.0.0",
