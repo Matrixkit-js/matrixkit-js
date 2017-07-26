@@ -2,6 +2,7 @@
 
   [![NPM version][npm-image]][npm-url]
   [![build status][travis-image]][travis-url]
+  [![Test coverage][codecov-image]][codecov-url]
   [![npm download][download-image]][download-url]
 
 Matrix manipulation and computation library.
@@ -178,5 +179,7 @@ var L = cholesky.lowerTriangularMatrix;
 [npm-url]: https://npmjs.org/package/matrixkit-js
 [travis-image]: https://img.shields.io/travis/Matrixkit-js/matrixkit-js/master.svg?style=flat-square
 [travis-url]: https://travis-ci.org/Matrixkit-js/matrixkit-js
+[codecov-image]: https://img.shields.io/codecov/c/github/Matrixkit-js/matrixkit-js.svg?style=flat-square
+[codecov-url]: https://codecov.io/github/Matrixkit-js/matrixkit-js
 [download-image]: https://img.shields.io/npm/dm/matrixkit-js.svg?style=flat-square
 [download-url]: https://npmjs.org/package/matrixkit-js
