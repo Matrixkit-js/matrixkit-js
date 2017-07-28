@@ -1,3 +1,15 @@
+<a name="5.0.1"></a>
+## [5.0.1](https://github.com/Matrixkit-js/matrixkit-js/compare/v5.0.0...v5.0.1) (2017-07-28)
+
+
+### Bug Fixes
+
+* Add test case ([4b72211](https://github.com/Matrixkit-js/matrixkit-js/commit/4b72211))
+* bug with SVD ([f615aa3](https://github.com/Matrixkit-js/matrixkit-js/commit/f615aa3))
+* rollup didn't understood .. ([3af231d](https://github.com/Matrixkit-js/matrixkit-js/commit/3af231d))
+
+
+
 <a name="5.0.0"></a>
 # [5.0.0](https://github.com/Matrixkit-js/matrixkit-js/compare/v4.0.0...v5.0.0) (2017-07-21)
 
