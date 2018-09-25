@@ -1,3 +1,18 @@
+<a name="5.2.0"></a>
+# [5.2.0](https://github.com/Matrixkit-js/matrixkit-js/compare/v5.1.1...v5.2.0) (2018-09-25)
+
+
+### Bug Fixes
+
+* complete type definitions ([ca63059](https://github.com/Matrixkit-js/matrixkit-js/commit/ca63059))
+
+
+### Features
+
+* create index.d.ts ([#74](https://github.com/Matrixkit-js/matrixkit-js/issues/74)) ([905c987](https://github.com/Matrixkit-js/matrixkit-js/commit/905c987))
+
+
+
 <a name="5.1.1"></a>
 ## [5.1.1](https://github.com/Matrixkit-js/matrixkit-js/compare/v5.1.0...v5.1.1) (2018-05-11)
 
