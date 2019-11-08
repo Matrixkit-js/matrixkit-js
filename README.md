@@ -1,8 +1,7 @@
 # matrixkit-js
 
 [![NPM version][npm-image]][npm-url]
-[![build status][travis-image]][travis-url]
-[![Test coverage][codecov-image]][codecov-url]
+[![build status][ci-image]][ci-url]
 [![npm download][download-image]][download-url]
 
 Matrix manipulation and computation library.
@@ -204,11 +203,9 @@ var dependencies = linearDependencies(A); // dependencies is a matrix with the d
 
 [MIT](./LICENSE)
 
-[npm-image]: https://img.shields.io/npm/v/matrixkit-js.svg?style=flat-square
+[npm-image]: https://img.shields.io/npm/v/matrixkit-js.svg
 [npm-url]: https://npmjs.org/package/matrixkit-js
-[travis-image]: https://img.shields.io/travis/Matrixkit-js/matrixkit-js/master.svg?style=flat-square
-[travis-url]: https://travis-ci.org/Matrixkit-js/matrixkit-js
-[codecov-image]: https://img.shields.io/codecov/c/github/Matrixkit-js/matrixkit-js.svg?style=flat-square
-[codecov-url]: https://codecov.io/github/Matrixkit-js/matrixkit-js
-[download-image]: https://img.shields.io/npm/dm/matrixkit-js.svg?style=flat-square
+[ci-image]: https://github.com/Matrixkit-js/matrixkit-js/workflows/Node.js%20CI/badge.svg?branch=master
+[ci-url]: https://github.com/Matrixkit-js/matrixkit-js/actions?query=workflow%3A%22Node.js+CI%22
+[download-image]: https://img.shields.io/npm/dm/matrixkit-js.svg
 [download-url]: https://npmjs.org/package/matrixkit-js
