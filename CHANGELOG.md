@@ -1,3 +1,5 @@
+# Changelog
+
 ### [6.5.2](https://github.com/Matrixkit-js/matrixkit-js/compare/v6.5.1...v6.5.2) (2020-10-09)
 
 
