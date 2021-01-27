@@ -110,6 +110,7 @@ const {
   QrDecomposition,
   LuDecomposition,
   CholeskyDecomposition,
+  EigenvalueDecomposition
 } = require('matrixkit-js');
 
 //===========================
