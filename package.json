@@ -1,7 +1,7 @@
 {
   "name": "matrixkit-js",
-  "version": "6.15.0",
-  "description": "Matrix manipulation and computation library",
+  "version": "3.2.1",
+  "description": "Dense matrix computation and linear algebra for JavaScript",
   "main": "matrix.js",
   "module": "src/index.js",
   "jsdelivr": "matrix.umd.js",
@@ -37,31 +37,32 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/Matrixkit-js/matrixkit-js.git"
+    "url": "git+https://github.com/Matrixkit-js/matrixkit-js.git"
   },
   "keywords": [
+    "matrixkit",
     "matrix",
+    "linear-algebra",
     "decomposition",
     "SVD",
-    "singular",
-    "value",
     "EVD",
-    "eigenvalue",
     "LU",
-    "Qr",
+    "QR",
     "Cholesky",
-    "data",
-    "mining",
-    "datamining",
-    "machine",
-    "learning"
+    "eigenvalue",
+    "javascript",
+    "typescript"
   ],
-  "author": "Michaël Zasso",
+  "author": {
+    "name": "LinNianPing",
+    "email": "lin.n.ping@proton.me"
+  },
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/Matrixkit-js/matrixkit-js/issues"
+    "url": "https://github.com/Matrixkit-js/matrixkit-js/issues",
+    "email": "lin.n.ping@proton.me"
   },
-  "homepage": "https://github.com/Matrixkit-js/matrixkit-js",
+  "homepage": "https://matrixkit-js.github.io/matrixkit-js/",
   "devDependencies": {
     "@babel/plugin-transform-modules-commonjs": "^7.27.1",
     "@rollup/plugin-commonjs": "^28.0.6",
